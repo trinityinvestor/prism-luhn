@@ -5,7 +5,7 @@ Send it 8 to 19 decimal digits; it answers `valid` or `invalid`, and
 `invalid request` for anything else: empty, too short, too long, a
 non-digit, a non-UTF-8 byte, or a request over the size limit.
 
-Live: https://humuhumu33.github.io/prism-luhn/ — the page loads the
+Live: https://trinityinvestor.github.io/prism-luhn/ — the page loads the
 app, verifies its fingerprint in your browser, and lets you send a
 number and replay the fourteen examples the archive carries.
 
@@ -83,7 +83,7 @@ press Replay all.
 From a shell, with Node 22:
 
 ```sh
-curl -sLO https://humuhumu33.github.io/prism-luhn/app.holo
+curl -sLO https://trinityinvestor.github.io/prism-luhn/app.holo
 npx prism-code@0.2.0 vectors app.holo
 npx prism-code@0.2.0 inspect app.holo
 ```
@@ -109,7 +109,7 @@ through https://mcp.uor.foundation/ before it was built here. The theorem
 lives in its own entrypoint module that the executable module does not
 import, and the digits are read one byte at a time with structural
 recursion; both shapes are copied from
-[prism-leap-year](https://github.com/humuhumu33/prism-leap-year).
+[prism-leap-year](https://github.com/trinityinvestor/prism-leap-year).
 [REPORT.md](REPORT.md) records how the build went, second by second.
 
 Licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE).

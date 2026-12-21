@@ -1,7 +1,7 @@
 {
   "name": "Luhn check",
   "shortName": "Luhn",
-  "live": "https://humuhumu33.github.io/prism-luhn/",
+  "live": "https://trinityinvestor.github.io/prism-luhn/",
   "purpose": "Validates a card number with the Luhn check. Send 8 to 19 digits; it answers valid or invalid, and invalid request for anything else.",
   "inputLabel": "Card number",
   "placeholder": "4539578763621486",
@@ -66,13 +66,13 @@
   "attestations": {
     "proof": {
       "id": "c954cc8e0955b5d67145d114dcda94c20307d124a8eef385764a2ee90d6c1288",
-      "url": "https://github.com/humuhumu33/prism-luhn#the-claim"
+      "url": "https://github.com/trinityinvestor/prism-luhn#the-claim"
     },
     "build": {
       "id": "26b51bda592f3ada947e481d97016adb405e76e2cb44e9ee52f8c642b2ef54f0",
-      "url": "https://github.com/humuhumu33/prism-luhn/actions/runs/41932965795"
+      "url": "https://github.com/trinityinvestor/prism-luhn/actions/runs/41932965795"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-luhn",
-  "report": "https://github.com/humuhumu33/prism-luhn/blob/main/REPORT.md"
+  "repository": "https://github.com/trinityinvestor/prism-luhn",
+  "report": "https://github.com/trinityinvestor/prism-luhn/blob/main/REPORT.md"
 }
